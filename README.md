@@ -268,13 +268,7 @@ docker compose up --build
 
 ---
 
-## 🧪 Testing
 
-Run the automated backend test suite:
-
-```bash
-python -m pytest backend/tests/
-```
 
 ---
 
